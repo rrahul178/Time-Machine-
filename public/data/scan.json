@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-10T06:44:53.319Z",
+  "updatedAt": "2026-12-10T23:57:49.651Z",
   "results": [
     {
       "market": "crypto",
       "symbol": "BTCUSDT",
       "interval": "1h",
-      "price": 48662.41,
+      "price": 46972.14,
       "signal": null,
       "probTP": null,
       "expectedR": null,
@@ -15,7 +15,7 @@
       "market": "crypto",
       "symbol": "ETHUSDT",
       "interval": "1h",
-      "price": 1477.65,
+      "price": 1450.06,
       "signal": null,
       "probTP": null,
       "expectedR": null,
@@ -25,57 +25,27 @@
       "market": "crypto",
       "symbol": "BNBUSDT",
       "interval": "1h",
-      "price": 448.13,
-      "signal": {
-        "setup": "ifvg",
-        "side": "short",
-        "entry": 450.38,
-        "sl": 456.4738337644096,
-        "tp": 438.19233247118075,
-        "rr": 2,
-        "risk": 6.093833764409624,
-        "barsAgo": 1,
-        "time": 1796875200000,
-        "hypothetical": false
-      },
-      "probTP": 0.3768,
-      "expectedR": 0.17167219496561892,
-      "hist": {
-        "n": 4,
-        "winRate": 0.5,
-        "expectancyR": 0.5
-      }
+      "price": 440.32,
+      "signal": null,
+      "probTP": null,
+      "expectedR": null,
+      "hist": null
     },
     {
       "market": "crypto",
       "symbol": "SOLUSDT",
       "interval": "1h",
-      "price": 60.77,
-      "signal": {
-        "setup": "ifvg",
-        "side": "short",
-        "entry": 60.82,
-        "sl": 61.74780913461505,
-        "tp": 58.964381730769894,
-        "rr": 2,
-        "risk": 0.9278091346150532,
-        "barsAgo": 2,
-        "time": 1796871600000,
-        "hypothetical": false
-      },
-      "probTP": 0.375,
-      "expectedR": 0.14721431005618416,
-      "hist": {
-        "n": 3,
-        "winRate": 0,
-        "expectancyR": -0.5848255267982266
-      }
+      "price": 58.2,
+      "signal": null,
+      "probTP": null,
+      "expectedR": null,
+      "hist": null
     },
     {
       "market": "crypto",
       "symbol": "XRPUSDT",
       "interval": "1h",
-      "price": 0.8125,
+      "price": 0.7823,
       "signal": null,
       "probTP": null,
       "expectedR": null,
@@ -85,7 +55,7 @@
       "market": "forex",
       "symbol": "EUR/USD",
       "interval": "1h",
-      "price": 1.08812,
+      "price": 1.0765,
       "signal": null,
       "probTP": null,
       "expectedR": null,
@@ -95,17 +65,32 @@
       "market": "forex",
       "symbol": "GBP/USD",
       "interval": "1h",
-      "price": 1.30353,
-      "signal": null,
-      "probTP": null,
-      "expectedR": null,
-      "hist": null
+      "price": 1.29073,
+      "signal": {
+        "setup": "fvg",
+        "side": "short",
+        "entry": 1.29073,
+        "sl": 1.2926843755965918,
+        "tp": 1.2868212488068163,
+        "rr": 2,
+        "risk": 0.0019543755965918397,
+        "barsAgo": 0,
+        "time": 1796979600000,
+        "hypothetical": false
+      },
+      "probTP": 0.337,
+      "expectedR": 0.2669610981379032,
+      "hist": {
+        "n": 11,
+        "winRate": 0.2727272727272727,
+        "expectancyR": 0.33735336398310295
+      }
     },
     {
       "market": "forex",
       "symbol": "USD/JPY",
       "interval": "1h",
-      "price": 161.00556,
+      "price": 161.57215,
       "signal": null,
       "probTP": null,
       "expectedR": null,
@@ -115,7 +100,7 @@
       "market": "forex",
       "symbol": "AUD/USD",
       "interval": "1h",
-      "price": 0.65949,
+      "price": 0.6502,
       "signal": null,
       "probTP": null,
       "expectedR": null,
@@ -125,7 +110,7 @@
       "market": "forex",
       "symbol": "XAU/USD",
       "interval": "1h",
-      "price": 3781.11233,
+      "price": 3683.91553,
       "signal": null,
       "probTP": null,
       "expectedR": null,
